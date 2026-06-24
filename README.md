@@ -416,6 +416,11 @@ Update the `cors` origin array in `server.js` if your deployment URL differs.
 
 ## Screenshots & UI
 
+<img width="1470" height="836" alt="Screenshot 2026-06-24 at 11 07 58 PM" src="https://github.com/user-attachments/assets/d64dd566-e9b8-4058-9fde-00f4f1659ebe" />
+<img width="1470" height="839" alt="Screenshot 2026-06-24 at 11 08 07 PM" src="https://github.com/user-attachments/assets/11931abb-9cdc-4c83-8671-579e87fdd725" />
+<img width="1470" height="837" alt="Screenshot 2026-06-24 at 11 08 19 PM" src="https://github.com/user-attachments/assets/440af8f3-a04c-43f7-8cce-528d09cfda2e" />
+
+
 ### Pages Overview
 
 | Page | Route | Description |
