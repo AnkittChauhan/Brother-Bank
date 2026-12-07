@@ -11,7 +11,7 @@ const PORT = process.env.PORT || 5000;
 
 // middleware
 app.use(cors({
-    origin: ['http://localhost:5173', 'http://localhost:3000', 'https://brother-bank-sage.vercel.app'],
+    origin: ['http://localhost:5173', 'http://localhost:3000', 'https://brother-bank-sage.vercel.app', 'https://www.brotherbank.me'],
     credentials: true
 }));
 app.use(express.json());
